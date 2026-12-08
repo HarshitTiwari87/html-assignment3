@@ -1,0 +1,132 @@
+<!--
+  Section Name : BCA AIDS - Sec B
+  Project Name : Responsive Personal Portfolio Website (CSS Advanced)
+  Page Name    : index.html (Home)
+  Author       : Harshit Tiwari (Roll No. 2601060188)
+  Assignment   : Web Dev I - Lab Assignment 3
+-->
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Responsive portfolio of Harshit Tiwari, BCA student.">
+    <title>Harshit Tiwari | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- ===== Header ===== -->
+    <header class="site-header" id="top">
+      <a class="logo" href="#top">Harshit<span>.</span></a>
+      <nav aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main id="main-content">
+
+      <!-- ===== Hero ===== -->
+      <section class="hero" id="hero">
+        <div class="hero-text">
+          <p class="hello">Hello, I am</p>
+          <h1>Harshit Tiwari</h1>
+          <h2 class="role">Full Stack Developer</h2>
+          <p>I build clean, responsive and accessible websites, and I am learning to turn ideas into complete web applications.</p>
+          <div class="hero-buttons">
+            <a class="btn" href="#projects">View Projects</a>
+            <a class="btn btn-outline" href="#contact">Contact Me</a>
+          </div>
+        </div>
+        <img class="hero-img" src="images/profile.svg" alt="Profile picture of Harshit Tiwari" width="260" height="260">
+      </section>
+
+      <!-- ===== About ===== -->
+      <section class="section" id="about">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-box">
+          <p>I am a first-year BCA student specialising in AI and Data Science (AIDS). I enjoy web development and have built a learning website, a portfolio and small Python programs.</p>
+          <p>I like clear layouts, readable code and learning something new every week. My goal is to grow into a full stack developer who builds useful products.</p>
+        </div>
+      </section>
+
+      <!-- ===== Skills (Grid) ===== -->
+      <section class="section alt" id="skills">
+        <h2 class="section-title">My Skills</h2>
+        <ul class="grid skills-grid">
+          <li class="card"><h3>HTML5</h3><p>Semantic, accessible page structure.</p><span class="level">Intermediate</span></li>
+          <li class="card"><h3>CSS3</h3><p>Flexbox, Grid, animations, responsive design.</p><span class="level">Intermediate</span></li>
+          <li class="card"><h3>JavaScript</h3><p>DOM basics and simple interactivity.</p><span class="level">Beginner</span></li>
+          <li class="card"><h3>Python</h3><p>Core programming and small scripts.</p><span class="level">Beginner</span></li>
+          <li class="card"><h3>Git &amp; GitHub</h3><p>Version control and repositories.</p><span class="level">Beginner</span></li>
+          <li class="card"><h3>SQL</h3><p>Basic queries and table design.</p><span class="level">Beginner</span></li>
+        </ul>
+      </section>
+
+      <!-- ===== Projects (Grid) ===== -->
+      <section class="section" id="projects">
+        <h2 class="section-title">My Projects</h2>
+        <div class="grid projects-grid">
+          <article class="card">
+            <h3>Skillora Learning Site</h3>
+            <p>Responsive online learning landing page with course cards, pricing and a contact form.</p>
+            <a class="btn btn-sm" href="#contact">Learn More</a>
+          </article>
+          <article class="card">
+            <h3>Personal Portfolio</h3>
+            <p>This one-page portfolio built with semantic HTML, Flexbox, Grid and animations.</p>
+            <a class="btn btn-sm" href="#top">View Site</a>
+          </article>
+          <article class="card">
+            <h3>Marks Calculator</h3>
+            <p>A Python program that calculates total, percentage and grade of a student.</p>
+            <a class="btn btn-sm" href="#contact">Learn More</a>
+          </article>
+          <article class="card">
+            <h3>To-Do List App</h3>
+            <p>A simple task list planned with HTML and CSS, to be extended with JavaScript.</p>
+            <a class="btn btn-sm" href="#contact">Learn More</a>
+          </article>
+        </div>
+      </section>
+
+      <!-- ===== Contact ===== -->
+      <section class="section alt" id="contact">
+        <h2 class="section-title">Contact Me</h2>
+        <form class="contact-form" action="#" method="post">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" placeholder="Write your message here" required></textarea>
+
+          <button class="btn" type="submit">Send Message</button>
+        </form>
+      </section>
+    </main>
+
+    <a class="back-to-top" href="#top">&#8593; Back to Top</a>
+
+    <!-- ===== Footer ===== -->
+    <footer class="site-footer">
+      <p>&copy; 2026 Harshit Tiwari | Roll No. 2601060188</p>
+      <ul class="footer-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li><a href="https://github.com/" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></li>
+      </ul>
+    </footer>
+  </body>
+</html>
